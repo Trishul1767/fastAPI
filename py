@@ -3,3 +3,4 @@ def hello(array: str):
 def hellowworld(array: list[str]):
     for item in array:
         print(item)
+#decorators
