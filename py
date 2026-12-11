@@ -16,6 +16,6 @@ print(myfunction())
 
 #Hello Sally
 
-By placing @changecase directly above the function definition, the function myfunction is being "decorated" with the changecase function.
+'''By placing @changecase directly above the function definition, the function myfunction is being "decorated" with the changecase function.
 The function changecase is the decorator.
-The function myfunction is the function that gets decorated.
+The function myfunction is the function that gets decorated.'''
