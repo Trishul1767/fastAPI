@@ -1,1 +1,3 @@
 source venv/bin/activate
+in the vs terminal to run the fastapi code:
+fastapi dev (file name).py
