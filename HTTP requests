@@ -1,1 +1,10 @@
 
+Method	Action / Purpose	Safe?	Idempotent?
+GET	Retrieves data from a server without modifying it.	Yes	Yes
+POST	Submits new data to the server, often creating a new resource.	No	No
+PUT	Replaces an entire existing resource with the submitted payload.	No	Yes
+PATCH	Applies partial modifications to an existing resource.	No	No
+DELETE	Removes the specified resource from the server.	No	Yes
+HEAD	Identical to GET, but returns only the response headers without a body.	Yes	Yes
+OPTIONS	Describes the communication options and allowed methods for a target resource.	Yes	Yes
+
